@@ -25,9 +25,16 @@ Presentar el nombre del usuario en mayúsculas
 Incluir un método _media_ que calcule la media de la colección.
 
 * **Fraction**
-Incluir métodos _isPropia_
-_Recordatorio:_ Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
+Incluir métodos
+ _isPropia_ 
+Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto.
+_multiplyFractions_
+método para multiplicar fracciones. La multiplicación de dos fracciones es otra fracción que tiene: Por numerador el producto de los numeradores. Por denominador el
+ * producto de los denominadores.
 
-**Espero comenzar a lanzar los tickets el domingo 25 de septiembre por la tarde noche conforme termine de configurar los test, las ramas y Travis.**
+_cmpFraction_
+método para fracciones. Si la primera fracción es mayor que la segunda devolverá -1 y 0 en caso contrario.
+ 
+**Espero comenzar a lanzar los tickets entre el 25/26 de septiembre por la tarde noche conforme termine de configurar todo**
 
 **Cualquier duda decirme y la resolvemos.**
