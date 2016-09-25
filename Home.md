@@ -12,7 +12,8 @@ En la actualidad, el proyecto consta de cuatro clases:
 * **Fraction**, maneja fracciones matemáticas
 
 ## Mejoras
-En todos los casos no es necesario incluir métodos adicionales para hacer salida por pantalla o consola, sólo modificar los existentes métodos, constructor, getters y setters según proceda. 
+En todos los casos no es necesario incluir métodos adicionales para hacer salida por pantalla o consola, sólo modificar los existentes métodos, constructor, getters y setters según proceda.
+Para la creación de las "Features" debeis crearos una rama que se incorpore posteriormente a la 
 
 * **Point**
 Aumentar a una tercera coordenada. En otras palabras modificar la clase para que maneje coordenadas no sólo en el plano, sino espaciales.
