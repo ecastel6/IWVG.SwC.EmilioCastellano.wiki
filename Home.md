@@ -23,6 +23,7 @@ Presentar el nombre del usuario en mayúsculas
 * **DecimalCollection**
 Incluir un método _media_ que calcule la media de la colección.
 
+* **Fraction**
 Incluir métodos _isPropia_
 _Recordatorio:_ Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 
