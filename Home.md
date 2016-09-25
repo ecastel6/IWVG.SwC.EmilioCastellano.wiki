@@ -36,6 +36,6 @@ Incluir métodos
 > > _cmpFraction_
 > > método para comparar fracciones. Si la primera fracción es mayor que la segunda devolverá -1 y 0 en caso contrario.
  
-**Espero comenzar a lanzar los tickets entre el 25/26 de septiembre por la tarde noche conforme termine de configurar todo**
+**Espero comenzar a lanzar los tickets a partir del 26 de septiembre por la tarde noche conforme termine de configurar todo**
 
 **Cualquier duda decirme y la resolvemos.**
