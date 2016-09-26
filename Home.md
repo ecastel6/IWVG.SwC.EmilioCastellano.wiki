@@ -15,7 +15,7 @@ En la actualidad, el proyecto consta de cuatro clases:
 ***
 #### Modificar los  métodos existentes, constructor, getters y setters según proceda. Recordar borrar los métodos main que hayáis creado antes de subir la clase con las mejoras.
 
-#### Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme haya aprobado las mejoras.
+#### Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma desde la rama _develop_. Una vez subida la Feature yo me encargo de fusionar con _develop_ y con _main_ conforme estén terminadas las mejoras.
 
 #### Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. A excepción de los test para la clase Point, están creados los test para los nuevos métodos de forma que los probéis una vez implementados antes de cerrar el ticket.
 
