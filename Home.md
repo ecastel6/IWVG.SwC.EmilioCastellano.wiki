@@ -12,29 +12,32 @@ En la actualidad, el proyecto consta de cuatro clases:
 * **Fraction**, maneja fracciones matemáticas
 
 ## Mejoras
-En todos los casos no es necesario incluir métodos adicionales para hacer salida por pantalla o consola, sólo modificar los existentes métodos, constructor, getters y setters según proceda.
-Para la creación de las "Features" debeis crearos una rama que se incorpore posteriormente a la 
+Importante
+***
+`**No es necesario incluir métodos main que den salida por consola, sólo modificar los  métodos existentes, constructor, getters y setters según proceda. Si necesitais para probar el método bien, pero borrarlos antes de subir la clase con las mejoras.**`
+`**Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme los nuevos métodos hayan pasado los test.**`
+`**Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. Están también creados los test para los nuevos métodos así que debéis probarlos una vez implementados antes de cerrar el ticket.**`
 
 * **Point**
 Aumentar a una tercera coordenada. En otras palabras modificar la clase para que maneje coordenadas no sólo en el plano, sino espaciales.
 
 * **User**
-Presentar el nombre del usuario en mayúsculas
+Crear la función _getNametoUpper_ que devuelve un String con el usuario en mayúsculas
 
 * **DecimalCollection**
-Incluir un método _media_ que calcule la media de la colección.
+Incluir un método _average_ que calcule la media de los valores de la colección.
 
 * **Fraction**
 Incluir métodos
 
-> > _isPropia_ 
-> > Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto.
+> > _isProper_ 
+> > Devuelve true si el numerador es menor que el denominador.
+
+> > _isImproper_
+> > Devuelve true si el  denominador es menor que el numerador.
 
 > > _multiplyFractions_
 > > método para multiplicar fracciones. La multiplicación de dos fracciones es otra fracción que tiene: Por numerador el producto de los numeradores. Por denominador el producto de los denominadores.
-
-> > _cmpFraction_
-> > método para comparar fracciones. Si la primera fracción es mayor que la segunda devolverá -1 y 0 en caso contrario.
  
 **Espero comenzar a lanzar los tickets a partir del 26 de septiembre por la tarde noche conforme termine de configurar todo**
 
