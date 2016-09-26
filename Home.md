@@ -13,9 +13,11 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 ### Importante
 ***
-`No es necesario incluir métodos main que den salida por consola, sólo modificar los  métodos existentes, constructor, getters y setters según proceda. Si lo necesitais para comprobar el código vale, pero borrarlos antes de subir la clase con las mejoras.`
-`Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme los nuevos métodos hayan pasado los test.`
-`Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. Están también creados los test para los nuevos métodos así que** debéis probarlos una vez implementados** antes de cerrar el ticket.`
+#### No es necesario incluir métodos main que den salida por consola, sólo modificar los  métodos existentes, constructor, getters y setters según proceda. Si lo necesitais para comprobar el código vale, pero borrarlos antes de subir la clase con las mejoras.
+
+#### Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme haya aprobado las mejoras.
+
+#### Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. Están también creados los test para los nuevos métodos así que** debéis probarlos una vez implementados** antes de cerrar el ticket.
 
 ## Mejoras (Features)
 * **Point**
