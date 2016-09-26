@@ -13,15 +13,15 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 ### Importante
 ***
-#### No es necesario incluir métodos main que den salida por consola, sólo modificar los  métodos existentes, constructor, getters y setters según proceda. Si lo necesitais para comprobar el código vale, pero borrarlos antes de subir la clase con las mejoras.
+#### Modificar los  métodos existentes, constructor, getters y setters según proceda. Recordar borrar los métodos main que hayáis creado antes de subir la clase con las mejoras.
 
 #### Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme haya aprobado las mejoras.
 
-#### Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. Están también creados los test para los nuevos métodos así que** debéis probarlos una vez implementados** antes de cerrar el ticket.
+#### Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. A excepción de los test para la clase Point, están creados los test para los nuevos métodos de forma que los probéis una vez implementados antes de cerrar el ticket.
 
 ## Mejoras (Features)
 * **Point**
-Modificar la clase de forma que limite los valores posibles de las coordenadas, para que sólo admita de 0  a 100.
+Modificar la clase de forma que limite los valores posibles de las coordenadas, para que sólo admita de 0  a 100. Dado que hay varias posibles soluciones el test se desarrollará en base a la ampliación.
 
 * **User**
 Crear la función _getNametoUpper_ que devuelve un String con el usuario en mayúsculas
@@ -41,6 +41,4 @@ Incluir métodos
 > > _multiplyFractions_
 > > método para multiplicar fracciones. La multiplicación de dos fracciones es otra fracción que tiene: Por numerador el producto de los numeradores. Por denominador el producto de los denominadores.
  
-**Espero comenzar a lanzar los tickets a partir del 26 de septiembre por la tarde noche conforme termine de configurar todo**
-
 **Cualquier duda decirme y la resolvemos.**
