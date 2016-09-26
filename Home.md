@@ -11,15 +11,15 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 * **Fraction**, maneja fracciones matemáticas
 
-## Mejoras
-Importante
+### Importante
 ***
-`**No es necesario incluir métodos main que den salida por consola, sólo modificar los  métodos existentes, constructor, getters y setters según proceda. Si necesitais para probar el método bien, pero borrarlos antes de subir la clase con las mejoras.**`
-`**Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme los nuevos métodos hayan pasado los test.**`
-`**Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. Están también creados los test para los nuevos métodos así que debéis probarlos una vez implementados antes de cerrar el ticket.**`
+`No es necesario incluir métodos main que den salida por consola, sólo modificar los  métodos existentes, constructor, getters y setters según proceda. Para probar vuestros métodos usarlos, pero borrarlos antes de subir la clase con las mejoras.`
+`Para la creación de las "Features" debéis crearos una rama denominada FeatureX donde X será el número asignado a la misma. Yo me encargo de fusionar las ramas conforme los nuevos métodos hayan pasado los test.`
+`Están creados los stub de los métodos en cada una de las clases, modificar los tipos según proceda. Están también creados los test para los nuevos métodos así que debéis probarlos una vez implementados antes de cerrar el ticket.`
 
+## Mejoras (Features)
 * **Point**
-Aumentar a una tercera coordenada. En otras palabras modificar la clase para que maneje coordenadas no sólo en el plano, sino espaciales.
+Modificar la clase de forma que limite los valores posibles de las coordenadas, para que sólo admita de 0  a 100.
 
 * **User**
 Crear la función _getNametoUpper_ que devuelve un String con el usuario en mayúsculas
